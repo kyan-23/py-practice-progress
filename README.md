@@ -6,4 +6,4 @@ personal progress on python cert
 
 *added variations of slicing and indexing
 
-Last Updated Thu December 27 2026
+Last Updated Mon December 28 2026
